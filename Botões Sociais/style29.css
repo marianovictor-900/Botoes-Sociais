@@ -1,0 +1,62 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap');
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Poppins',sans-serif;
+}
+
+body{
+  height:100vh;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  background: linear-gradient(135deg,#0f172a,#1e293b);
+}
+
+/* CONTAINER */
+.social-container{
+  display:grid;
+  grid-template-columns: repeat(2, 160px);
+  gap:20px;
+}
+
+/* BOTÕES */
+.btn{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:10px;
+  height:55px;
+  border:none;
+  border-radius:10px;
+  cursor:pointer;
+  font-size:16px;
+  font-weight:500;
+  color:#fff;
+  transition:0.3s;
+  box-shadow:0 8px 15px rgba(0,0,0,0.3);
+}
+
+/* HOVER */
+.btn:hover{
+  transform: translateY(-4px);
+  box-shadow:0 12px 20px rgba(0,0,0,0.4);
+}
+
+/* CLICK */
+.btn:active{
+  transform: scale(0.95);
+}
+
+/* CORES PERSONALIZADAS */
+.whatsapp{ background:#25D366; }
+.linkedin{ background:#0A66C2; }
+.github{ background:#111; }
+.telegram{ background:#229ED9; }
+
+/* ÍCONES */
+.btn i{
+  font-size:20px;
+}
